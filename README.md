@@ -1,45 +1,109 @@
-<h1 align="center">Hi 👋, I'm Tasdik</h1>
-<h3 align="center">Aspiring Computational Engineer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ytasdik&label=Profile%20views&color=0e75b6&style=flat" alt="ytasdik" /> </p>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ytasdik</sub></p>
+<h1>★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★</h1>
+<h2>Product-minded developer</h2>
+<p>Just a bloke with a computer doing stuff</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Sylhet, Bangladesh</sub></p>
+<p><a href="https://github.com/ytasdik">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/326483324?u=f080c91368b61cddb3665e737e874ec6e87e7fbf&amp;v=4" width="180" alt="★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<p align="left"> <a href="https://twitter.com/<>" target="blank"><img src="https://img.shields.io/twitter/follow/<>?logo=twitter&style=for-the-badge" alt="<>" /></a> </p>
+<h2>What teams can evaluate quickly</h2>
 
-- 🌱 I’m currently learning **Octave,Scilab and OpenFOAM**
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Product-minded developer</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>1 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>4 contributions · 1 active days</p></td>
+</tr>
+</table>
 
-- 🤝 I’m looking for help with [Ladybird Browser](https://github.com/LadybirdBrowser/ladybird)
+<p><sub>Just a bloke with a computer doing stuff</sub></p>
 
-- 👨‍💻 All of my projects are available at [<>](<>)
+<h2>Proof at a glance</h2>
 
-- 📝 I regularly write articles on [<>](<>)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-- 📫 How to reach me **mtasdikyousuf@gmail.com**
-
-- 📄 Know about my experiences [<>](<>)
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/ytasdik" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="ytasdik" height="30" width="40" /></a>
-<a href="https://twitter.com/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://kaggle.com/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://fb.com/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://instagram.com/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://medium.com/@<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@<>" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/<>" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="<>" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/<>" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="<>" height="30" width="40" /></a>
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ytasdik"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ GitHub proof metrics" />
+</picture></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+<h2>Selected work</h2>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ytasdik&" alt="ytasdik" /></p>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&repos=ytasdik%2Fytasdik&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&repos=ytasdik%2Fytasdik&v=recruiter-projects-1&mode=dark" width="100%" alt="★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/ytasdik/ytasdik">ytasdik</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/ytasdik/ytasdik">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="100%" align="center"><sub>Language data will appear as public repositories are indexed.</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ytasdik&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F326483324%3Fu%3Df080c91368b61cddb3665e737e874ec6e87e7fbf%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/ytasdik">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ytasdik">GitSkins</a></sub></p>
