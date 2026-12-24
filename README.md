@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · ytasdik</sub></p>
-<h1>★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★</h1>
+<h1>𝗧𝗮𝘀𝗱𝗶𝗸</h1>
 <h2>Product-minded developer</h2>
 <p>Just a bloke with a computer doing stuff</p>
 <p><strong>● Building and sharing work in public</strong></p>
