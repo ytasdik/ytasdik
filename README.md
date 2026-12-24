@@ -11,9 +11,7 @@
 <p><sub>Based in Sylhet, Bangladesh</sub></p>
 <p><a href="https://github.com/ytasdik">GitHub</a></p>
 </td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/326483324?u=f080c91368b61cddb3665e737e874ec6e87e7fbf&amp;v=4" width="180" alt="★彡 𝗧𝗮𝘀𝗱𝗶𝗸 彡★ GitHub avatar" />
-</td>
+
 </tr>
 </table>
 </div>
